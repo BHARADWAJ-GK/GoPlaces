@@ -1,4 +1,4 @@
-#  Travel GLobe :Full-Stack Web Application 
+#  GoPlaces :Full-Stack Web Application 
 
 A full-stack web application designed to allow users to explore and book accommodations with detailed descriptions, interactive maps, and image galleries. This project uses **MVC architecture** with a variety of technologies such as **MongoDB**, **Passport.js**, **Cloudinary**, **Mapbox**, and more. The application ensures secure user authentication, CRUD operations, and session management, while also offering user-specific permissions to manage listings.
 
